@@ -1,5 +1,13 @@
 {
   "dependencies": {
+    "com.rbcgames.rbcunitycommon": {
+      "version": "file:com.rbcgames.rbcunitycommon",
+      "depth": 0,
+      "source": "embedded",
+      "dependencies": {
+        "com.unity.test-framework": "1.6.0"
+      }
+    },
     "com.unity.ai.navigation": {
       "version": "2.0.10",
       "depth": 0,
@@ -192,14 +200,6 @@
         "com.unity.modules.jsonserialize": "1.0.0"
       },
       "url": "https://packages.unity.com"
-    },
-    "com.unity_babpnbnxd_2xha.rbcunitycommon": {
-      "version": "file:com.unity_babpnbnxd_2xha.rbcunitycommon",
-      "depth": 0,
-      "source": "embedded",
-      "dependencies": {
-        "com.unity.test-framework": "1.6.0"
-      }
     },
     "com.unity.modules.accessibility": {
       "version": "1.0.0",

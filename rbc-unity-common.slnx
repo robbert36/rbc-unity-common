@@ -1,8 +1,8 @@
 ﻿<Solution>
-  <Project Path="Unitybabpnbnxd2xha.Rbcunitycommon.Editor.Tests.csproj" />
-  <Project Path="Unitybabpnbnxd2xha.Rbcunitycommon.Editor.csproj" />
-  <Project Path="Assembly-CSharp-Editor.csproj" />
   <Project Path="Unitybabpnbnxd2xha.Rbcunitycommon.Tests.csproj" />
-  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Assembly-CSharp-Editor.csproj" />
   <Project Path="Unitybabpnbnxd2xha.Rbcunitycommon.csproj" />
+  <Project Path="Unitybabpnbnxd2xha.Rbcunitycommon.Editor.Tests.csproj" />
+  <Project Path="Assembly-CSharp.csproj" />
+  <Project Path="Unitybabpnbnxd2xha.Rbcunitycommon.Editor.csproj" />
 </Solution>

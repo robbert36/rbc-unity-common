@@ -14,9 +14,8 @@ permissions:
   contents: write
 
 env:
-  PROJECT_PATH: unity_project
-  PACKAGE_NAME: com.yourcompany.packagename
-
+  PROJECT_PATH: .
+  PACKAGE_NAME: com.rbcgames.rbcunitycommon
 jobs:
   determineVersion:
     runs-on: ubuntu-22.04
