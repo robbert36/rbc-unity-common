@@ -1,0 +1,14 @@
+{
+    "name": "Unitybabpnbnxd2xha.Rbcunitycommon.Editor.Tests",
+    "references": [
+        "Unitybabpnbnxd2xha.Rbcunitycommon.Editor",
+        "Unitybabpnbnxd2xha.Rbcunitycommon"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}

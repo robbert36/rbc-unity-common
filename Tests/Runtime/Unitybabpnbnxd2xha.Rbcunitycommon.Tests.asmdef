@@ -1,0 +1,11 @@
+{
+    "name": "Unitybabpnbnxd2xha.Rbcunitycommon.Tests",
+    "references": [
+        "Unitybabpnbnxd2xha.Rbcunitycommon"
+    ],
+    "optionalUnityReferences": [
+        "TestAssemblies"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": []
+}

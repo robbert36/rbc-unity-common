@@ -1,0 +1,10 @@
+{
+    "name": "Unitybabpnbnxd2xha.Rbcunitycommon.Editor",
+    "references": [
+      "Unitybabpnbnxd2xha.Rbcunitycommon"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": []
+}
